@@ -60,18 +60,22 @@ export const PORTFOLIO_DATA = {
     focus:
       'Software Architecture, Technical "Puzzles", and Solution-Focused Developement',
     asciiBanner: `
-           _      _____ _____ ______   
-     /\\   | |    |_   _/ ____|  ____|              
-    /  \\  | |      | || |    | |__                 
-   / /\\ \\ | |      | || |    |  __|                
-  / ____ \\| |____ _| || |____| |____               
- /_/____\\_\\______|_____\\_____|______|______ _____  
-   / ____|  __ \\| |  | | \\ | |  __ \\|  ____|  __ \\ 
-  | |  __| |__) | |  | |  \\| | |  | | |__  | |__) |
-  | | |_ |  _  /| |  | | .   | |  | |  __| |  _  / 
-  | |__| | | \\ \\| |__| | |\\  | |__| | |____| | \\ \\ 
-   \\_____|_|  \\_\\\\____/|_| \\_|_____/|______|_|  \\_\\
-`,
+▀█████▓▓▓▄  █▄         █▄   ▄█████▓▓▓▀ ▄████▓▓▓▀
+  ▀     ▓▓▓ ██▓▄       ▓▓▒▄ █▓▓    ▀   █▓▓   ▀  
+ ▄▓     ▒▒░ ▓▓▒        ▒▒▒  ▓▒▒        ▓▒▒      
+   ▀▒▒░     ▒░         ▒░   ▒░░        ▒▒░░░     
+░░▒     ░░▒ ░░▒        ░░▒  ░░▒        ░░▒      
+▒▒▓    ▄▒▒▓ ▒▒▓▄      ▄▒▒▓  ▒▒▓    ▄   ▒▒▓   ▄  
+▀▓▓     ▀▓▓  ▀▓▓▓▓▓▓▀  ▀▓▓   ▀▓█▓▓▓▓▓▄  ▀▓▓▓▓▓▓▄
+  ▀       ▀              ▀
+       ▄█████▓▓▓▀  ▀███████▓▓▓▓▄  ▀████▄▀   ▓▄  ▀█████▓█▓▓▓▄  ▀█████▓▓▓▓▄  ▄████▓▓▓▀ ▀███████▓▓▓▓▄ 
+       █▓▓    ▀      ▀  ▄    ▀▓▓▒   ▀  ▄    ▓▓▒   ▀  ▄   ▀▓▓▒   ▀ ▄   ▀▓▓▒ █▓▓   ▀     ▀  ▄    ▀▓▓▒
+       ▓▒▒  ▄▄▄▄▄▄    █▓▓   ▄▒░▀       ░    ▒▒░      ░    ▒▒░   ██▓    ▒▒░ ▓▒▒          █▓▓   ▄▒░▀ 
+       ▒░░    ▒░░     ▓▒▒  ▀░▄       ░░▒    ░ ░    ░░▒    ░ ░   ▓▓▒    ░ ░ ▒▒░░░        ▓▒▒  ▀░▄   
+       ░░▒    ░░▒     ░ ░    ░░▒     ▒▒▒    ░░▒    ▒▒▒    ░░▒   ▒░     ░░▒ ░░▒          ░ ░    ░░▒ 
+       ▒▒▓    ▒▒▓    ▄░▒▓    ▒▒▓    ▄▒▓▓▄   ▒▒▓   ▄▒▓▓    ▒▒▓  ▄░▒▓    ▒▒▓ ▒▒▓   ▄     ▄░▒▓    ▒▒▓ 
+        ▀▓▓█▓█▓▓█     ▀▓▓    ▓▓█     ▀▓▓▓▓▓▓▓▓▀    ▀▓▓    ▓▓█   ▀▓▓ ▀▓▓▓▓▀  ▀▓▓▓▓▓▓▄    ▀▓▓    ▓▓█ `,
+
     specs: {
       OS: "Garuda Linux x86_64 / Windows 11",
       Kernel: "6.18.64-xanmod-1-lts",
@@ -87,7 +91,7 @@ export const PORTFOLIO_DATA = {
 
   skills: [
     {
-      category: "Core Languages",
+      category: "Programming Languages",
       icon: "⚡",
       skills: [
         {
@@ -127,16 +131,16 @@ export const PORTFOLIO_DATA = {
           tag: "COMPETENT",
         },
         {
-          name: "Scala",
-          level: 60,
-          experience: "2 years",
-          tag: "COMPETENT",
-        },
-        {
           name: "Kotlin",
           level: 40,
           experience: "1 year",
           tag: "ADEPT",
+        },
+        {
+          name: "Scala",
+          level: 60,
+          experience: "2 years",
+          tag: "COMPETENT",
         },
         {
           name: "Haskell",
@@ -157,16 +161,16 @@ export const PORTFOLIO_DATA = {
           tag: "ADEPT",
         },
         {
-          name: "HTML / CSS",
-          level: 60,
-          experience: "5 years",
-          tag: "COMPETENT",
-        },
-        {
           name: "SQL & NoSQL",
           level: 70,
           experience: "3 years",
           tag: "ADVANCED",
+        },
+        {
+          name: "HTML / CSS",
+          level: 60,
+          experience: "5 years",
+          tag: "COMPETENT",
         },
       ],
     },

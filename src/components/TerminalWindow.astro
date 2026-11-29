@@ -22,18 +22,18 @@ import { ALL_THEMES } from "../config/themeConfig";
           class="w-3 h-3 rounded-full bg-emerald-500/80 hover:bg-emerald-500 cursor-pointer inline-block border border-emerald-700 transition-colors"
         ></span>
       </div>
-      <div class="text-xs font-mono font-bold text-(--fg-bright) flex items-center gap-1.5">
+      <div class="text-xs font-fira font-bold text-(--fg-bright) flex items-center gap-1.5">
         <span class="text-(--fg-dim)">alice@quantum-box:</span>
-        <span id="current-path" class="text-(--accent) font-mono">
+        <span id="current-path" class="text-(--accent) font-fira">
           ~/portfolio
         </span>
-        <span class="text-[10px] px-1.5 py-0.5 rounded bg-(--border-color)-(--fg-dim) font-mono">
+        <span class="text-[10px] px-1.5 py-0.5 rounded bg-(--border-color)-(--fg-dim) font-fira">
           main*
         </span>
       </div>
     </div>
 
-    <div class="flex items-center gap-1 bg-(--bg-card) border border-(--border-color) p-0.5 rounded-none text-xs font-mono">
+    <div class="flex items-center gap-1 bg-(--bg-card) border border-(--border-color) p-0.5 rounded-none text-xs font-fira">
       <button
         id="tab-cli"
         class="hidden md:inline-block px-3 py-1 font-bold text-(--fg-bright) bg-(--border-color) border-b-2 border-(--accent) cursor-pointer transition-colors"
@@ -48,12 +48,12 @@ import { ALL_THEMES } from "../config/themeConfig";
       </button>
     </div>
 
-    <div class="flex items-center gap-2 text-xs font-mono">
+    <div class="flex items-center gap-2 text-xs font-fira">
       <div class="relative group">
         <select
           id="theme-select"
           aria-label="Select Color Theme"
-          class="bg-(--bg-card) text-(--fg-bright)er border-(--border-color) px-2 py-1 text-xs font-mono cursor-pointer focus:outline-none focus:border-(--border-active)"
+          class="bg-(--bg-card) text-(--fg-bright)er border-(--border-color) px-2 py-1 text-xs font-fira cursor-pointer focus:outline-none focus:border-(--border-active)"
         >
           {ALL_THEMES.map((theme) => (
             <option value={theme.id}>
@@ -124,7 +124,7 @@ import { ALL_THEMES } from "../config/themeConfig";
     <slot />
   </main>
 
-  <footer class="bg-(--status-bar-bg) border-t border-(--border-color) px-4 py-1.5 text-[11px] font-mono text-(--fg-dim) flex flex-wrap items-center justify-between gap-2 select-none">
+  <footer class="bg-(--status-bar-bg) border-t border-(--border-color) px-4 py-1.5 text-[11px] font-fira text-(--fg-dim) flex flex-wrap items-center justify-between gap-2 select-none">
     <div class="flex items-center gap-4">
       <span class="flex items-center gap-1.5 text-emerald-400 font-bold">
         <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
@@ -148,12 +148,12 @@ import { ALL_THEMES } from "../config/themeConfig";
       </span>
       <span
         id="status-radio-meter"
-        class="text-(--accent) font-mono font-bold"
+        class="text-(--accent) font-fira font-bold"
       ></span>
     </div>
 
     <div class="flex items-center gap-4">
-      <span id="live-clock" class="text-(--fg-bright) font-mono">
+      <span id="live-clock" class="text-(--fg-bright) font-fira">
         00:00:00 UTC
       </span>
       <span class="text-(--accent) font-bold">TUI_ENGINE v5.0</span>

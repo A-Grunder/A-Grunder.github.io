@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Share+Tech+Mono&display=swap');
+@import url(https://cdn.jsdelivr.net/npm/firacode@6.2.0/distr/fira_code.css);
 @import "tailwindcss";
 
 :root {
@@ -88,15 +88,38 @@
   --status-bar-bg: #080808;
 }
 
+[data-theme="cappuccino"] {
+  --bg-main: #1b1411;
+  --bg-card: #251c18;
+  --bg-card-hover: #322620;
+  --fg-main: #f5e6d3;
+  --fg-dim: #a88e79;
+  --fg-bright: #ffffff;
+  --accent: #e69a58;
+  --accent-secondary: #d4813b;
+  --border-color: #4a352c;
+  --border-active: #e69a58;
+  --glow-color: rgba(230, 154, 88, 0.25);
+  --selection-bg: #4a352c;
+  --selection-fg: #f5e6d3;
+  --status-bar-bg: #0e0a08;
+}
+
 body {
   background-color: var(--bg-main);
   color: var(--fg-main);
-  font-family: 'JetBrains Mono', 'Share Tech Mono', monospace;
+  font-family: "Fira Code", monospace;
+  font-feature-settings:
+    "calt", "cv14", "cv16", "cv25", "cv26", "cv27", "cv28", "cv30", "cv32",
+    "ss01", "ss02", "ss03", "ss04", "ss05", "ss06", "ss07", "ss09", "zero",
+    "onum";
   margin: 0;
   padding: 0;
   min-height: 100vh;
   overflow-x: hidden;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 ::-webkit-scrollbar {
@@ -138,16 +161,17 @@ body {
   height: 100vh;
   pointer-events: none;
   z-index: 9999;
-  background: linear-gradient(
-    rgba(18, 16, 16, 0) 50%,
-    rgba(0, 0, 0, 0.75) 50%
-  ), linear-gradient(
-    90deg,
-    rgba(255, 0, 0, 0.06),
-    rgba(0, 255, 0, 0.02),
-    rgba(0, 0, 255, 0.06)
-  );
-  background-size: 100% 4px, 6px 100%;
+  background:
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.75) 50%),
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.06),
+      rgba(0, 255, 0, 0.02),
+      rgba(0, 0, 255, 0.06)
+    );
+  background-size:
+    100% 4px,
+    6px 100%;
   opacity: var(--scanline-opacity);
 }
 
@@ -190,4 +214,12 @@ body {
 
 .crt-flicker {
   animation: crtFlicker 0.15s infinite;
+}
+
+.font-fira {
+  font-family: "Fira Code";
+  font-feature-settings:
+    "calt", "cv14", "cv16", "cv25", "cv26", "cv27", "cv28", "cv30", "cv32",
+    "ss01", "ss02", "ss03", "ss04", "ss05", "ss06", "ss07", "ss09", "zero",
+    "onum";
 }

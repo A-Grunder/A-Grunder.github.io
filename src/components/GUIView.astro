@@ -7,7 +7,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
 
 <div
   id="view-gui"
-  class="hidden flex-col space-y-6 font-mono text-xs md:text-sm"
+  class="hidden flex-col space-y-6 font-fira text-xs md:text-sm"
 >
   <!-- Top Neofetch System Summary Card -->
   <Neofetch />
@@ -16,41 +16,56 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
     <!-- Sidebar Navigation Tree -->
     <aside class="lg:col-span-3 border border-(--border-color) bg-(--bg-card) p-4 space-y-4">
+      <div class="">
+        <a
+          href={developer.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full text-center block pt-2.5 pb-1.5 border border-(--border-color) bg-(--bg-main) hover:border-(--border-active) text-(--fg-bright) text-xs font-bold transition-colors items-center"
+        >
+          GitHub Profile ↗
+        </a>
+      </div>
+      <div class="pt-0 border-b border-(--border-color) pb-2">
+        <a
+          href={developer.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full text-center block pt-2.5 pb-1.5 border border-(--border-color) bg-(--bg-main) hover:border-(--border-active) text-(--fg-bright) text-xs font-bold transition-colors items-center"
+        >
+          Linkedin ↗
+        </a>
+      </div>
+
       <div class="text-(--accent) font-bold border-b border-(--border-color) pb-2 flex items-center justify-between">
         <span>📁 EXPLORER</span>
         <span class="text-[10px] text-(--fg-dim)">CONTENTS</span>
       </div>
 
-      <nav class="space-y-1 font-mono text-xs">
+      <nav class="space-y-1 font-fira text-xs">
         <a
           href="#gui-about"
           class="gui-nav-item flex items-center gap-2 p-1.5 hover:bg-(--border-color) text-(--fg-bright) font-bold transition-colors"
         >
-          <span class="text-yellow-400">📄</span> bio.txt (About Me)
+          <span class="text-yellow-400">📄 bio.txt (About Me)</span>
         </a>
         <a
           href="#gui-skills"
           class="gui-nav-item flex items-center gap-2 p-1.5 hover:bg-(--border-color) text-(--fg-bright) transition-colors"
         >
-          <span class="text-emerald-400">⚙️</span> skills.sh (Skills)
-        </a>
-        <a
-          href="#gui-collabs"
-          class="gui-nav-item flex items-center gap-2 p-1.5 hover:bg-(--border-color) text-(--fg-bright) transition-colors"
-        >
-          <span class="text-purple-400">🤝</span> collabs.md (Collabs)
+          <span class="text-emerald-400">⚙️ skills.sh (Skills)</span>
         </a>
         <a
           href="#gui-github"
           class="gui-nav-item flex items-center gap-2 p-1.5 hover:bg-(--border-color) text-(--fg-bright) transition-colors"
         >
-          <span class="text-sky-400">🐙</span> github.sh (GitHub Stats)
+          <span class="text-sky-400">🐙 github.sh (GitHub Stats)</span>
         </a>
         <a
           href="#gui-contact"
           class="gui-nav-item flex items-center gap-2 p-1.5 hover:bg-(--border-color) text-(--fg-bright) transition-colors"
         >
-          <span class="text-red-400">✉️</span> contact.txt (Contact)
+          <span class="text-red-400">✉️ contact.txt (Contact)</span>
         </a>
         <button
           type="button"
@@ -81,10 +96,6 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
           CONTENT SPEC
         </div>
         <div class="flex justify-between text-(--fg-main)">
-          <span>Active Collabs:</span>
-          <span class="font-bold text-(--fg-bright)">{collabs.length}</span>
-        </div>
-        <div class="flex justify-between text-(--fg-main)">
           <span>Skill Domains:</span>
           <span class="font-bold text-yellow-400">{skills.length}</span>
         </div>
@@ -94,28 +105,6 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
             {developer.experience}+ Years
           </span>
         </div>
-      </div>
-
-      <!-- Quick GitHub Link -->
-      <div class="pt-2">
-        <a
-          href={developer.github}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full text-center block px-3 py-2 border border-(--border-color) bg-(--bg-main) hover:border-(--border-active) text-(--fg-bright) text-xs font-bold transition-colors items-center"
-        >
-          GitHub Profile ↗
-        </a>
-      </div>
-      <div class="pt-0">
-        <a
-          href={developer.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full text-center block px-3 py-1.5 border border-(--border-color) bg-(--bg-main) hover:border-(--border-active) text-(--fg-bright) text-xs font-bold transition-colors items-center"
-        >
-          Linkedin ↗
-        </a>
       </div>
     </aside>
 
@@ -128,7 +117,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
       >
         <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-b border-(--border-color) pb-3">
           <h2 class="text-xs sm:text-base font-bold text-(--fg-bright) flex items-center gap-1.5 sm:gap-2 truncate">
-            <span class="text-(--accent)">></span> CAT BIO.TXT // ABOUT ME
+            <span class="text-(--accent)"></span> CAT BIO.TXT // ABOUT ME
           </h2>
           <span class="text-[10px] sm:text-xs text-(--fg-dim) shrink-0">
             [READ-ONLY]
@@ -172,7 +161,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
       >
         <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-b border-(--border-color) pb-3">
           <h2 class="text-xs sm:text-base font-bold text-(--fg-bright) flex items-center gap-1.5 sm:gap-2 truncate">
-            <span class="text-(--accent)">></span> ./SKILLS.SH // TECHNICAL
+            <span class="text-(--accent)"></span> ./SKILLS.SH // TECHNICAL
             PROFICIENCY
           </h2>
           <span class="text-[10px] sm:text-xs text-(--fg-dim) shrink-0">
@@ -204,11 +193,11 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
                             class="h-full bg-(--fg-dim) opacity-40 absolute left-0 top-0"
                             style={`width: ${skill.level}%`}
                           />
-                          <span class="relative z-10 text-[10px] text-(--fg-bright) font-mono">
+                          <span class="relative z-10 text-[10px] text-(--fg-bright) font-fira">
                             {skill.level}%
                           </span>
                         </div>
-                        <span class="text-[9px] px-1 bg-(--border-color) text-(--accent) font-bold w-16 text-center uppercase">
+                        <span class="text-[9px] px-1 pt-0.5 bg-(--border-color) text-(--accent) font-bold w-16 text-center uppercase">
                           {skill.tag}
                         </span>
                       </div>
@@ -248,7 +237,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
                 </span>
               </div>
 
-              {item.asciiLogo && <pre class="my-2 p-2.5 bg-(--bg-card) text-[10px] sm:text-xs text-(--fg-bright) overflow-x-auto leading-tight select-none border border-(--border-color) font-mono whitespace-pre">{item.asciiLogo}</pre>}
+              {item.asciiLogo && <pre class="my-2 p-2.5 bg-(--bg-card) text-[10px] sm:text-xs text-(--fg-bright) overflow-x-auto leading-tight select-none border border-(--border-color) font-fira whitespace-pre">{item.asciiLogo}</pre>}
 
               <div class="text-xs">
                 <span class="text-(--accent) font-bold">Partner Org:</span>{" "}
@@ -307,7 +296,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
       >
         <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-b border-(--border-color) pb-3">
           <h2 class="text-xs sm:text-base font-bold text-(--fg-bright) flex items-center gap-1.5 sm:gap-2 truncate">
-            <span class="text-(--accent)">></span> CAT GITHUB.SH // REPOSITORIES
+            <span class="text-(--accent)"></span> CAT GITHUB.SH // REPOSITORIES
             & METRICS
           </h2>
           <span class="text-[10px] sm:text-xs text-emerald-400 font-bold flex items-center gap-1.5 shrink-0">
@@ -316,11 +305,11 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
           </span>
         </div>
 
-        <div id="gui-gh-loading" class="text-xs text-(--fg-dim) py-2 font-mono">
+        <div id="gui-gh-loading" class="text-xs text-(--fg-dim) py-2 font-fira">
           Connecting to GitHub API & caching statistics...
         </div>
 
-        <div id="gui-gh-content" class="hidden space-y-4 font-mono">
+        <div id="gui-gh-content" class="hidden space-y-4 font-fira">
           <!-- Metric Counter Cards -->
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3">
             <div class="border border-(--border-color) bg-(--bg-main) p-2 sm:p-3 text-center">
@@ -400,7 +389,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
       >
         <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 border-b border-(--border-color) pb-3">
           <h2 class="text-xs sm:text-base font-bold text-(--fg-bright) flex items-center gap-1.5 sm:gap-2 truncate">
-            <span class="text-(--accent)">></span> TRANSMIT MAIL // CONTACT
+            <span class="text-(--accent)"></span> TRANSMIT MAIL // CONTACT
           </h2>
           <span class="text-[10px] sm:text-xs text-(--fg-dim) shrink-0">
             [INQUIRIES]
@@ -426,7 +415,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
                 type="text"
                 required
                 placeholder="e.g. Linus Torvalds"
-                class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-mono focus:outline-none"
+                class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-fira focus:outline-none"
               />
             </div>
             <div class="space-y-1">
@@ -442,7 +431,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
                 type="email"
                 required
                 placeholder="linus@kernel.org"
-                class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-mono focus:outline-none"
+                class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-fira focus:outline-none"
               />
             </div>
           </div>
@@ -460,7 +449,7 @@ const { developer, skills, collabs } = PORTFOLIO_DATA;
               required
               rows="4"
               placeholder="Enter your message or collaboration inquiry..."
-              class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-mono focus:outline-none resize-none"
+              class="w-full bg-(--bg-main) text-(--fg-bright) border border-(--border-color) focus:border-(--border-active) p-2 text-xs font-fira focus:outline-none resize-none"
             ></textarea>
           </div>
 

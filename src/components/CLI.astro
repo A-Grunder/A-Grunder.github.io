@@ -2,7 +2,7 @@
 import { PORTFOLIO_DATA } from "../data/portfolio";
 ---
 
-<div id="view-cli" class="flex flex-col flex-1 font-mono text-xs md:text-sm">
+<div id="view-cli" class="flex flex-col flex-1 font-fira text-xs md:text-sm">
   <!-- Terminal Welcome Message & Banner -->
   <div class="mb-4 space-y-1.5 text-(--fg-main)">
     <div class="text-(--accent) font-bold">
@@ -33,7 +33,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
         {PORTFOLIO_DATA.developer.status}
       </div>
       <div class="text-xs text-(--accent) mt-1 font-bold">
-        Type 'about', 'skills', or 'collabs' to explore content.
+        Type 'about', 'skills', or 'github' to explore content.
       </div>
     </div>
   </div>
@@ -53,7 +53,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
         autocomplete="off"
         spellcheck="false"
         placeholder="Type 'about', 'skills', or 'github'..."
-        class="w-full bg-transparent text-(--fg-bright) font-mono focus:outline-none caret-(--accent) py-1 text-xs md:text-sm"
+        class="w-full bg-transparent text-(--fg-bright) font-fira focus:outline-none caret-(--accent) py-1 text-xs md:text-sm"
       />
     </div>
   </div>
@@ -156,7 +156,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
       if (!output) return;
       const echoDiv = document.createElement("div");
       echoDiv.className =
-        "flex items-center gap-2 font-mono text-xs md:text-sm font-bold mt-3";
+        "flex items-center gap-2 font-fira text-xs md:text-sm font-bold mt-3";
       echoDiv.innerHTML = `
         <span class="text-[var(--accent)]"><span class="text-emerald-400">guest</span>@<span class="text-[var(--fg-bright)]">quantum-box</span>:<span class="text-cyan-400">~</span>$</span>
         <span class="text-[var(--fg-bright)]">${escapeHtml(cmd)}</span>
@@ -167,7 +167,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
     function appendOutput(html: string) {
       if (!output) return;
       const outDiv = document.createElement("div");
-      outDiv.className = "mt-1 text-xs md:text-sm font-mono leading-relaxed";
+      outDiv.className = "mt-1 text-xs md:text-sm font-fira leading-relaxed";
       outDiv.innerHTML = html;
       output.appendChild(outDiv);
 
@@ -196,21 +196,21 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
           playSuccessSound();
           renderSkills();
           break;
-
+        /* 
         case "collabs":
         case "collaborations":
           playSuccessSound();
           renderCollabs();
           break;
-
+ */
         case "cat":
           playSuccessSound();
           const fileArg = (args[0] || "").toLowerCase();
           if (fileArg === "bio.txt" || fileArg === "bio") renderAbout();
           else if (fileArg === "skills.sh" || fileArg === "skills")
             renderSkills();
-          else if (fileArg === "collabs.md" || fileArg === "collabs")
-            renderCollabs();
+          /* else if (fileArg === "collabs.md" || fileArg === "collabs")
+            renderCollabs(); */
           else if (fileArg === "contact.txt" || fileArg === "contact")
             renderContact();
           else if (
@@ -285,7 +285,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
         case "ls":
           playSuccessSound();
           appendOutput(`
-            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 text-xs font-mono py-1">
+            <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2 text-xs font-fira py-1">
               <span class="text-yellow-400 font-bold">📄 bio.txt</span>
               <span class="text-emerald-400 font-bold">⚙️ skills.sh</span>
               <span class="text-purple-400 font-bold">🤝 collabs.md</span>
@@ -379,7 +379,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
           };
           if (winPong.togglePong) winPong.togglePong(true);
           appendOutput(
-            `<div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-mono text-xs">
+            `<div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-fira text-xs">
               <div class="text-[var(--accent)] font-bold">🕹️ LAUNCHING PONG.EXE...</div>
               <div class="text-[var(--fg-dim)] text-[11px] mt-1">Controls: [W/S] or [↑/↓] to move paddle • [SPACE] to serve/pause • [ESC] to exit</div>
             </div>`,
@@ -394,7 +394,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
           };
           if (winSnake.toggleSnake) winSnake.toggleSnake(true);
           appendOutput(
-            `<div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-mono text-xs">
+            `<div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-fira text-xs">
               <div class="text-emerald-400 font-bold">🐍 LAUNCHING SNAKE.EXE...</div>
               <div class="text-[var(--fg-dim)] text-[11px] mt-1">Controls: [W/A/S/D] or Arrow Keys to steer • [SPACE] to pause • [ESC] to exit</div>
             </div>`,
@@ -455,7 +455,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
 
     function renderHelp() {
       let html = `
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-mono">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-fira">
           <div class="text-[var(--fg-bright)] font-bold border-b border-[var(--border-color)] pb-1 mb-2">AVAILABLE TERMINAL COMMANDS</div>
           <div class="space-y-1.5 text-xs">
       `;
@@ -474,7 +474,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
     function renderAbout() {
       const { developer } = PORTFOLIO_DATA;
       appendOutput(`
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 font-mono text-xs space-y-2">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 font-fira text-xs space-y-2">
           <div class="text-[var(--fg-bright)] font-bold text-sm border-b border-[var(--border-color)] pb-1">📄 ABOUT ME // ${developer.name}</div>
           <p class="text-[var(--fg-main)] leading-relaxed">${developer.bio}</p>
           <div class="text-[var(--fg-dim)] italic">${developer.quote}</div>
@@ -490,7 +490,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
       let html = `<div class="space-y-3 my-2">`;
       PORTFOLIO_DATA.skills.forEach((cat) => {
         html += `
-          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 text-xs font-mono">
+          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 text-xs font-fira">
             <div class="text-[var(--accent)] font-bold mb-2 flex items-center gap-2">
               <span>${cat.icon}</span>
               <span>${cat.category}</span>
@@ -498,12 +498,12 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
             <div class="space-y-1.5">
         `;
         cat.skills.forEach((s) => {
-          const filledCount = Math.round(s.level / 10);
-          const bar = "█".repeat(filledCount) + "░".repeat(10 - filledCount);
+          const filledCount = Math.floor(s.level / 20);
+          const bar = "█".repeat(filledCount) + "░".repeat(20 - filledCount);
           html += `
-            <div class="grid grid-cols-12 gap-2 items-center">
+            <div class="grid grid-cols-12 gap-1 items-center">
               <span class="col-span-4 sm:col-span-3 text-[var(--fg-bright)] font-bold truncate">${s.name}</span>
-              <span class="col-span-6 sm:col-span-7 text-[var(--fg-main)] text-[11px] font-mono">[${bar}] ${s.level}%</span>
+              <span class="col-span-6 sm:col-span-7 text-[var(--fg-main)] text-[11px] font-fira">[${bar}] ${s.level}%</span>
               <span class="col-span-2 text-right text-[var(--fg-dim)] text-[10px]">${s.experience}</span>
             </div>
           `;
@@ -514,17 +514,17 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
       appendOutput(html);
     }
 
-    function renderCollabs() {
+    /* function renderCollabs() {
       let html = `<div class="space-y-3 my-2">`;
       PORTFOLIO_DATA.collabs.forEach((c) => {
         html += `
-          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 text-xs font-mono space-y-2 hover:border-[var(--border-active)] transition-colors">
+          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 text-xs font-fira space-y-2 hover:border-[var(--border-active)] transition-colors">
             <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
               <span class="text-[var(--fg-bright)] font-bold text-sm">🤝 ${c.title}</span>
               <span class="px-2 py-0.5 text-[10px] bg-[var(--border-color)] text-[var(--accent)] font-bold uppercase">${c.partnerType}</span>
             </div>
             <div class="text-[var(--accent)] font-bold">Partner: <span class="text-[var(--fg-bright)]">${c.partner}</span> // Role: <span class="text-emerald-400">${c.role}</span></div>
-            ${c.asciiLogo ? `<pre class="my-2 p-2 bg-[var(--bg-main)] text-[10px] text-[var(--fg-bright)] overflow-x-auto leading-tight select-none border border-[var(--border-color)] font-mono whitespace-pre">${c.asciiLogo}</pre>` : ""}
+            ${c.asciiLogo ? `<pre class="my-2 p-2 bg-[var(--bg-main)] text-[10px] text-[var(--fg-bright)] overflow-x-auto leading-tight select-none border border-[var(--border-color)] font-fira whitespace-pre">${c.asciiLogo}</pre>` : ""}
             <p class="text-[var(--fg-main)] leading-relaxed">${c.description}</p>
             <ul class="list-disc list-inside text-[var(--fg-dim)] space-y-0.5">
               ${c.contributions.map((cont) => `<li>${cont}</li>`).join("")}
@@ -537,7 +537,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
       });
       html += `</div>`;
       appendOutput(html);
-    }
+    } */
 
     function renderNeofetch() {
       const { developer } = PORTFOLIO_DATA;
@@ -566,7 +566,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
       }
 
       appendOutput(`
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-mono text-xs space-y-2">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-fira text-xs space-y-2">
           <div class="text-[var(--fg-bright)] font-bold border-b border-[var(--border-color)] pb-1">${developer.alias}</div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <div><span class="text-[var(--accent)] font-bold">Name:</span> ${developer.name}</div>
@@ -586,7 +586,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
     function renderContact() {
       const { developer } = PORTFOLIO_DATA;
       appendOutput(`
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-mono space-y-2">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-fira space-y-2">
           <div class="text-[var(--fg-bright)] font-bold text-sm border-b border-[var(--border-color)] pb-1">✉️ CONTACT INFO</div>
           <div><span class="text-[var(--accent)] font-bold">Email:</span> ${developer.email}</div>
           <div><span class="text-[var(--accent)] font-bold">GitHub:</span> ${developer.github}</div>
@@ -598,7 +598,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
     function renderLinks() {
       const dev = PORTFOLIO_DATA.developer;
       appendOutput(`
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 font-mono text-xs space-y-3">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 font-fira text-xs space-y-3">
           <div class="text-[var(--accent)] font-bold border-b border-[var(--border-color)] pb-2 flex items-center justify-between">
             <span>🔗 OFFICIAL SOCIAL & PROFILE LINKS</span>
             <span class="text-[10px] text-[var(--fg-dim)]">[INTERACTIVE]</span>
@@ -769,7 +769,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
           ? engine.getTracks()
           : RADIO_CONFIG.tracks;
         let html = `
-          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-mono text-xs space-y-1.5">
+          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3 my-2 font-fira text-xs space-y-1.5">
             <div class="text-[var(--accent)] font-bold border-b border-[var(--border-color)] pb-1 mb-2 flex justify-between">
               <span>📻 AVAILABLE RADIO STATIONS & CUSTOM YOUTUBE SONGS</span>
               <span>${trackList.length} TRACKS</span>
@@ -793,7 +793,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
         engine.toggleModal(true);
         const status = engine.getStatus();
         appendOutput(`
-          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3.5 my-2 text-xs font-mono space-y-2.5">
+          <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-3.5 my-2 text-xs font-fira space-y-2.5">
             <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
               <span class="text-[var(--accent)] font-bold flex items-center gap-1.5">
                 <span>📻</span> RETRO CASSETTE RADIO // LO-FI + YOUTUBE
@@ -816,7 +816,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
 
               <div class="flex items-center justify-between text-[11px] pt-2 border-t border-[var(--border-color)]/60 text-[var(--fg-dim)]">
                 <span>🔊 VOL: <strong class="text-[var(--accent)]">${status.volume}%</strong></span>
-                <span>SPECTRUM: <strong class="text-[var(--accent)] font-mono"> ▂▃▅▆▇</strong></span>
+                <span>SPECTRUM: <strong class="text-[var(--accent)] font-fira"> ▂▃▅▆▇</strong></span>
               </div>
             </div>
 
@@ -830,12 +830,12 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
 
     async function renderGitHub() {
       appendOutput(
-        `<div class="text-[var(--fg-dim)] text-xs font-mono">Connecting to GitHub REST API...</div>`,
+        `<div class="text-[var(--fg-dim)] text-xs font-fira">Connecting to GitHub REST API...</div>`,
       );
       const stats = await fetchGitHubStats();
       if (!stats) {
         appendOutput(
-          `<div class="text-red-400 font-mono text-xs">Failed to fetch GitHub stats or rate-limited. Try again shortly.</div>`,
+          `<div class="text-red-400 font-fira text-xs">Failed to fetch GitHub stats or rate-limited. Try again shortly.</div>`,
         );
         return;
       }
@@ -848,7 +848,7 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
         .join(" • ");
 
       appendOutput(`
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-mono space-y-3">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-fira space-y-3">
           <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
             <span class="text-sky-400 font-bold flex items-center gap-1.5">
               <span>🐙</span> GITHUB PROFILE & ACTIVITY METRICS
@@ -899,18 +899,18 @@ import { PORTFOLIO_DATA } from "../data/portfolio";
 
     async function renderRepos() {
       appendOutput(
-        `<div class="text-[var(--fg-dim)] text-xs font-mono">Fetching repository list...</div>`,
+        `<div class="text-[var(--fg-dim)] text-xs font-fira">Fetching repository list...</div>`,
       );
       const stats = await fetchGitHubStats();
       if (!stats || !stats.topRepos.length) {
         appendOutput(
-          `<div class="text-red-400 font-mono text-xs">No repositories retrieved. Check network connection.</div>`,
+          `<div class="text-red-400 font-fira text-xs">No repositories retrieved. Check network connection.</div>`,
         );
         return;
       }
 
       let html = `
-        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-mono space-y-2.5">
+        <div class="border border-[var(--border-color)] bg-[var(--bg-card)] p-4 my-2 text-xs font-fira space-y-2.5">
           <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-2">
             <span class="text-sky-400 font-bold flex items-center gap-1.5">
               <span>📦</span> FEATURED GITHUB REPOSITORIES

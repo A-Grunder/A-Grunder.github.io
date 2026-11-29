@@ -5,7 +5,7 @@ import process from "node:process";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://a/grunder.github.io",
+  site: "https://a-grunder.github.io",
   base: "/",
   devToolbar: {
     enabled: false,

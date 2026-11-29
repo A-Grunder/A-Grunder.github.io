@@ -8,7 +8,7 @@
 >
   <div
     id="radio-window"
-    class="w-full max-w-xl max-h-[94vh] sm:max-h-[90vh] border-2 border-(--border-active) bg-(--bg-main) shadow-2xl relative font-mono text-(--fg-main) flex flex-col my-auto overflow-hidden rounded-sm"
+    class="w-full max-w-xl max-h-[94vh] sm:max-h-[90vh] border-2 border-(--border-active) bg-(--bg-main) shadow-2xl relative font-fira text-(--fg-main) flex flex-col my-auto overflow-hidden rounded-sm"
   >
     <!-- Window Header -->
     <div class="bg-(--status-bar-bg) border-b border-(--border-color) px-3 py-2 flex items-center justify-between shrink-0">
@@ -116,7 +116,7 @@
             </div>
             <div
               id="radio-time-display"
-              class="text-[11px] sm:text-xs font-mono text-(--accent) whitespace-nowrap font-bold"
+              class="text-[11px] sm:text-xs font-fira text-(--accent) whitespace-nowrap font-bold"
             >
               0:00 / 0:00
             </div>
@@ -166,7 +166,7 @@
             />
             <span
               id="radio-vol-label"
-              class="text-[10px] sm:text-[11px] text-(--fg-dim) font-mono w-7 sm:w-8"
+              class="text-[10px] sm:text-[11px] text-(--fg-dim) font-fira w-7 sm:w-8"
             >
               100%
             </span>
@@ -185,7 +185,7 @@
             id="yt-url-input"
             type="text"
             placeholder="Paste YouTube link (e.g. https://youtu.be/... or watch?v=...)"
-            class="flex-1 bg-(--bg-card) border border-(--border-color) px-2.5 py-1.5 text-[11px] sm:text-xs text-(--fg-bright) font-mono focus:border-(--accent) outline-none"
+            class="flex-1 bg-(--bg-card) border border-(--border-color) px-2.5 py-1.5 text-[11px] sm:text-xs text-(--fg-bright) font-fira focus:border-(--accent) outline-none"
           />
           <button
             id="yt-add-btn"
@@ -197,7 +197,7 @@
       </div>
 
       <!-- Playlist Selection Drawer -->
-      <div class="p-2.5 sm:p-3 bg-(--bg-main) max-h-36 sm:max-h-48 overflow-y-auto font-mono text-[11px] sm:text-xs space-y-1">
+      <div class="p-2.5 sm:p-3 bg-(--bg-main) max-h-36 sm:max-h-48 overflow-y-auto font-fira text-[11px] sm:text-xs space-y-1">
         <div class="text-[10px] text-(--fg-dim) font-bold uppercase tracking-wider mb-2 border-b border-(--border-color) pb-1 flex justify-between">
           <span>TRACKLIST & CUSTOM SONGS</span>
           <span id="radio-track-count-badge">5 TRACKS</span>
@@ -223,7 +223,7 @@
     </div>
 
     <!-- Footer -->
-    <div class="bg-(--status-bar-bg) border-t border-(--border-color) px-3 py-1.5 flex items-center justify-between text-[9px] sm:text-[10px] text-(--fg-dim) shrink-0 font-mono">
+    <div class="bg-(--status-bar-bg) border-t border-(--border-color) px-3 py-1.5 flex items-center justify-between text-[9px] sm:text-[10px] text-(--fg-dim) shrink-0 font-fira">
       <span class="truncate">Supports MP3 + YouTube streams</span>
       <span class="shrink-0 ml-1 hidden sm:inline">
         <kbd class="px-1 py-0.5 border border-(--border-color) bg-(--bg-card) text-(--fg-bright)">
@@ -779,7 +779,7 @@
 
       row.innerHTML = `
         <div class="flex items-center gap-2 truncate pr-2">
-          <span class="text-(--fg-dim) text-[10px] w-4 font-mono">${idx + 1}.</span>
+          <span class="text-(--fg-dim) text-[10px] w-4 font-fira">${idx + 1}.</span>
           <span class="radio-row-title text-(--fg-bright) font-bold truncate">${track.title}</span>
           <span class="text-(--fg-dim) text-[10px]">(${track.artist})</span>
         </div>
