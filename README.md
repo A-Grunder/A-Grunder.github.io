@@ -15,4 +15,4 @@ Built with **Astro.js v7** & **Tailwind CSS v4**.
 👾 It can also be found on [GitHub](https://github.com/nivinvysakh/astro-tui-portfolio).  
 Licensed under the [MIT License](THEME_LICENSE.MD).© 2026 Nivin
 
-Distributed under the [MIT License](LICENSE.MD). © 2026 A-Grunder
+Distributed under the [MIT License](LICENSE). © 2026 A-Grunder
