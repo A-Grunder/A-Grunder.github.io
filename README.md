@@ -13,6 +13,6 @@ Built with **Astro.js v7** & **Tailwind CSS v4**.
 
 > ✨ This theme - Retro TUI Portfolio - is officially listed and available on the [Astro Theme Directory](https://astro.build/themes/details/retro-tui-portfolio/).  
 👾 It can also be found on [GitHub](https://github.com/nivinvysakh/astro-tui-portfolio).  
-Licensed under the [MIT License](LICENSE.MD).© 2026 Nivin
+Licensed under the [MIT License](THEME_LICENSE.MD).© 2026 Nivin
 
-Distributed under the [MIT License](LICENSE.MD). © 2026 Nivin
+Distributed under the [MIT License](LICENSE.MD). © 2026 A-Grunder
