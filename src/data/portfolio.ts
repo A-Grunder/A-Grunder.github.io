@@ -36,7 +36,7 @@ export const PORTFOLIO_DATA = {
     handle: "A-Grunder",
     title: "Junnior Full Stack Software Engineer",
     experience: "3",
-    alias: "root@quantum-box",
+    alias: "root@tui",
     email: "alice.grunder@outlook.com",
     github: "https://github.com/A-Grunder",
     linkedin: "https://www.linkedin.com/in/alice-grunder/",
