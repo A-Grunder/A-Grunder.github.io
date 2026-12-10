@@ -1,20 +1,11 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import TerminalWindow from "../components/TerminalWindow.astro";
-import MobileNotice from "../components/MobileNotice.astro";
-import CLI from "../components/CLI.astro";
-import GUIView from "../components/GUIView.astro";
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout title="Alice Grunder // Portfolio">
-  <TerminalWindow>
-    <!-- Mobile Notice Banner -->
-    <MobileNotice />
-
-    <!-- CLI Mode View -->
-    <CLI />
-
-    <!-- GUI Visual Dashboard Mode View -->
-    <GUIView />
-  </TerminalWindow>
+<Layout>
+	<Welcome />
 </Layout>
